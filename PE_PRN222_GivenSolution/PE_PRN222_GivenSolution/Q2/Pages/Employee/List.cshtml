@@ -1,0 +1,99 @@
+@page
+@model Q2.Pages.Employee.ListModel
+@{
+    int selectedDept = Model.DepartmentId ?? 0;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+</head>
+<body>
+    <div b-b4snup7eis class="container">
+        <main b-b4snup7eis role="main" class="pb-3">
+            <div class="text-center">
+                <h1 class="display-4">Employee List Page</h1>
+                <div>
+                    <div>
+                        <form action="/Employee/List" method="get">
+                            <select id="sl_department" name="DepartmentId">
+                                <option id="op_0" value="0" @(selectedDept == 0 ? "selected" : "")>Select one department</option>
+                                @foreach(var d in Model.Departments)
+                                {
+                                    var selected = d.DepartmentId == selectedDept ? "selected" : "";
+                                    <option id="op_@d.DepartmentId" value="@d.DepartmentId" @selected>@d.DepartmentName</option>
+                                }
+
+                                
+                            </select>
+                            <button type="submit" id="bt_filter">Filter</button>
+                        </form>
+                    </div>
+
+                    <div>
+                        <div style="width:70%;float:left">
+                            <h2>Employee List:</h2>
+                            <table>
+                                <tr>
+                                    <th>EmployeeName</th>
+                                    <th>DateOfBirth</th>
+                                    <th>Department</th>
+                                    <th>Position</th>
+                                    <th>HireDate</th>
+                                    <th></th>
+                                </tr>
+                                @if (Model.Employees != null && Model.Employees.Any())
+                                {
+                                    @foreach (var e in Model.Employees)
+                                    {
+                                        var dobText = e.Dob.HasValue ? e.Dob.Value.ToString("dd/MM/yyyy") : "";
+                                        var deptName = e.Department != null ? e.Department.DepartmentName : "";
+                                        <tr>
+
+                                            <td id="td_employeeName_@e.EmployeeId">@e.Name</td>
+                                            <td id="td_dateOfBirth_@e.EmployeeId">@dobText</td>
+                                            <td id="td_department_@e.EmployeeId">@deptName </td>
+                                            <td id="td_position_@e.EmployeeId">@e.Position</td>
+                                            <td id="td_hireDate_@e.EmployeeId">@e.HireDate</td>
+                                            <td>
+                                                <a id="a_@e.EmployeeId" href="/Employee/List?EmployeeId=@e.EmployeeId&DepartmentId=@selectedDept">View skills</a>
+                                            </td>
+                                        </tr>
+                                    }
+                                }
+                                
+                                
+                            </table>
+                        </div>
+                        <div style="width:30%;float:left">
+                            @if (Model.SelectedEmployee != null && Model.Skills != null && Model.Skills.Any()){
+                            <h2>Skills of employee "@Model.SelectedEmployee.Name":</h2>
+                            <table>
+                                <tr>
+                                    <th>Skill Name</th>
+                                    <th>ProficiencyLevel</th>
+                                    <th>AcquiredDate</th>
+                                </tr>
+                                
+                                @foreach(var s in Model.Skills)
+                                {
+                                    <tr>
+                                        <td id="td_skillName_@Model.SelectedEmployee.EmployeeId">@s.Skill.SkillName</td>
+                                        <td id="td_proficiencyLevel_@Model.SelectedEmployee.EmployeeId">@s.ProficiencyLevel</td>
+                                        <td id="td_acquiredDate_@Model.SelectedEmployee.EmployeeId">@s.AcquiredDate</td>
+                                    </tr>
+                                }
+                                
+                            </table>
+                            }
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>

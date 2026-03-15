@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\pages\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\pages\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\pages\\employee\\list.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\pages\\employee\\list.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\repositories\\iemplrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\repositories\\iemplrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\models\\employeeskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\models\\employeeskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\repositories\\emplrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\repositories\\emplrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E6B50EF-D5F2-4978-913C-D7D8F8899632}|Q2\\Q2.csproj|solutionrelative:q2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|solutionrelative:q1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q1\\serverresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|solutionrelative:q1\\serverresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|e:\\downloads\\pe_prn222\\pe_prn222_givensolution\\pe_prn222_givensolution\\q1\\borrowerrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A74824-36FE-445E-93C6-DD088D093870}|Q1\\Q1.csproj|solutionrelative:q1\\borrowerrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Project.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "Q2\\Models\\Project.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Project.cs",
+              "RelativeToolTip": "Q2\\Models\\Project.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:24:28.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "Q2\\Models\\Skill.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Skill.cs",
+              "RelativeToolTip": "Q2\\Models\\Skill.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:24:25.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeSkill.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\EmployeeSkill.cs",
+              "RelativeDocumentMoniker": "Q2\\Models\\EmployeeSkill.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\EmployeeSkill.cs",
+              "RelativeToolTip": "Q2\\Models\\EmployeeSkill.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:24:19.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Q2\\Models\\Employee.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Models\\Employee.cs",
+              "RelativeToolTip": "Q2\\Models\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:48:58.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "libman.json",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\libman.json",
+              "RelativeDocumentMoniker": "Q2\\libman.json",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\libman.json",
+              "RelativeToolTip": "Q2\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T14:46:47.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmplRepository.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Repositories\\EmplRepository.cs",
+              "RelativeDocumentMoniker": "Q2\\Repositories\\EmplRepository.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Repositories\\EmplRepository.cs",
+              "RelativeToolTip": "Q2\\Repositories\\EmplRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:34:07.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmplRepository.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Repositories\\IEmplRepository.cs",
+              "RelativeDocumentMoniker": "Q2\\Repositories\\IEmplRepository.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Repositories\\IEmplRepository.cs",
+              "RelativeToolTip": "Q2\\Repositories\\IEmplRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:29:24.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "List.cshtml.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Pages\\Employee\\List.cshtml.cs",
+              "RelativeDocumentMoniker": "Q2\\Pages\\Employee\\List.cshtml.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Pages\\Employee\\List.cshtml.cs",
+              "RelativeToolTip": "Q2\\Pages\\Employee\\List.cshtml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:22:56.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Pages\\Employee\\List.cshtml",
+              "RelativeDocumentMoniker": "Q2\\Pages\\Employee\\List.cshtml",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Pages\\Employee\\List.cshtml",
+              "RelativeToolTip": "Q2\\Pages\\Employee\\List.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T14:22:41.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Program.cs",
+              "RelativeDocumentMoniker": "Q2\\Program.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\Program.cs",
+              "RelativeToolTip": "Q2\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:18:21.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\appsettings.json",
+              "RelativeDocumentMoniker": "Q2\\appsettings.json",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q2\\appsettings.json",
+              "RelativeToolTip": "Q2\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T14:15:32.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServerResponse.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\ServerResponse.cs",
+              "RelativeDocumentMoniker": "Q1\\ServerResponse.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\ServerResponse.cs",
+              "RelativeToolTip": "Q1\\ServerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T13:43:24.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BorrowerRecord.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\BorrowerRecord.cs",
+              "RelativeDocumentMoniker": "Q1\\BorrowerRecord.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\BorrowerRecord.cs",
+              "RelativeToolTip": "Q1\\BorrowerRecord.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T13:40:24.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\Program.cs",
+              "RelativeDocumentMoniker": "Q1\\Program.cs",
+              "ToolTip": "E:\\Downloads\\PE_PRN222\\PE_PRN222_GivenSolution\\PE_PRN222_GivenSolution\\Q1\\Program.cs",
+              "RelativeToolTip": "Q1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T13:31:46.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
